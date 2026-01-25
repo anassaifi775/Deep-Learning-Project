@@ -1,0 +1,5 @@
+==> 2026-01-25 15:25:54 <==
+# cmd: /opt/miniconda3/bin/conda create -p std python=3.8 -y
+# conda version: 25.5.1
++defaults/osx-arm64::ca-certificates-2025.12.2-hca03da5_0
+# update specs: ['python=3.8']
